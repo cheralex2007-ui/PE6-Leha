@@ -1,0 +1,14 @@
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\bin\Debug\PE6.3LB.exe.config
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\bin\Debug\PE6.3LB.exe
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\bin\Debug\PE6.3LB.pdb
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB.csproj.AssemblyReference.cache
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\MainWindow.baml
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\MainWindow.g.cs
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\App.g.cs
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB_MarkupCompile.cache
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB.g.resources
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6._3LB.Properties.Resources.resources
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB.csproj.GenerateResource.cache
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB.csproj.CoreCompileInputs.cache
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB.exe
+C:\Users\a1\source\repos\PE6.3LB\PE6.3LB\obj\Debug\PE6.3LB.pdb

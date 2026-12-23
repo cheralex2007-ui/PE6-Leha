@@ -1,0 +1,14 @@
+C:\Users\a1\source\repos\PE3.1\PE3.1\bin\Debug\net10.0\PE3.1.exe
+C:\Users\a1\source\repos\PE3.1\PE3.1\bin\Debug\net10.0\PE3.1.deps.json
+C:\Users\a1\source\repos\PE3.1\PE3.1\bin\Debug\net10.0\PE3.1.runtimeconfig.json
+C:\Users\a1\source\repos\PE3.1\PE3.1\bin\Debug\net10.0\PE3.1.dll
+C:\Users\a1\source\repos\PE3.1\PE3.1\bin\Debug\net10.0\PE3.1.pdb
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.AssemblyInfoInputs.cache
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.AssemblyInfo.cs
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.csproj.CoreCompileInputs.cache
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.dll
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\refint\PE3.1.dll
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.pdb
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\PE3.1.genruntimeconfig.cache
+C:\Users\a1\source\repos\PE3.1\PE3.1\obj\Debug\net10.0\ref\PE3.1.dll
